@@ -1,0 +1,6 @@
+  angel , 7,5 
+
+MARIA;8
+Luis,abc
+Ramon,11
+Sara,5
